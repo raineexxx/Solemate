@@ -1,0 +1,9 @@
+C:\Users\ADMIN\source\repos\SolemateKicksDB\SolemateKicksDB\obj\Debug\SolemateKicksDB.csproj.AssemblyReference.cache
+C:\Users\ADMIN\source\repos\SolemateKicksDB\SolemateKicksDB\obj\Debug\SolemateKicksDB.Properties.Resources.resources
+C:\Users\ADMIN\source\repos\SolemateKicksDB\SolemateKicksDB\obj\Debug\SolemateKicksDB.csproj.GenerateResource.cache
+C:\Users\ADMIN\source\repos\SolemateKicksDB\SolemateKicksDB\obj\Debug\SolemateKicksDB.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\SolemateKicksDB\SolemateKicksDB\bin\Debug\SolemateKicksDB.exe.config
+C:\Users\ADMIN\source\repos\SolemateKicksDB\SolemateKicksDB\bin\Debug\SolemateKicksDB.exe
+C:\Users\ADMIN\source\repos\SolemateKicksDB\SolemateKicksDB\bin\Debug\SolemateKicksDB.pdb
+C:\Users\ADMIN\source\repos\SolemateKicksDB\SolemateKicksDB\obj\Debug\SolemateKicksDB.exe
+C:\Users\ADMIN\source\repos\SolemateKicksDB\SolemateKicksDB\obj\Debug\SolemateKicksDB.pdb
