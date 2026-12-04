@@ -7,3 +7,17 @@ C:\Users\ADMIN\source\repos\SolemateKicksDB\SolemateKicksDB\bin\Debug\SolemateKi
 C:\Users\ADMIN\source\repos\SolemateKicksDB\SolemateKicksDB\bin\Debug\SolemateKicksDB.pdb
 C:\Users\ADMIN\source\repos\SolemateKicksDB\SolemateKicksDB\obj\Debug\SolemateKicksDB.exe
 C:\Users\ADMIN\source\repos\SolemateKicksDB\SolemateKicksDB\obj\Debug\SolemateKicksDB.pdb
+C:\Users\JoeG\OneDrive - Rectify Group\Documents\Personal\Angie\Solemate\SolemateKicksDB\SolemateKicksDB\bin\Debug\SolemateKicksDB.exe.config
+C:\Users\JoeG\OneDrive - Rectify Group\Documents\Personal\Angie\Solemate\SolemateKicksDB\SolemateKicksDB\bin\Debug\SolemateKicksDB.exe
+C:\Users\JoeG\OneDrive - Rectify Group\Documents\Personal\Angie\Solemate\SolemateKicksDB\SolemateKicksDB\bin\Debug\SolemateKicksDB.pdb
+C:\Users\JoeG\OneDrive - Rectify Group\Documents\Personal\Angie\Solemate\SolemateKicksDB\SolemateKicksDB\bin\Debug\mscorlib.dll
+C:\Users\JoeG\OneDrive - Rectify Group\Documents\Personal\Angie\Solemate\SolemateKicksDB\SolemateKicksDB\bin\Debug\normidna.nlp
+C:\Users\JoeG\OneDrive - Rectify Group\Documents\Personal\Angie\Solemate\SolemateKicksDB\SolemateKicksDB\bin\Debug\normnfc.nlp
+C:\Users\JoeG\OneDrive - Rectify Group\Documents\Personal\Angie\Solemate\SolemateKicksDB\SolemateKicksDB\bin\Debug\normnfd.nlp
+C:\Users\JoeG\OneDrive - Rectify Group\Documents\Personal\Angie\Solemate\SolemateKicksDB\SolemateKicksDB\bin\Debug\normnfkc.nlp
+C:\Users\JoeG\OneDrive - Rectify Group\Documents\Personal\Angie\Solemate\SolemateKicksDB\SolemateKicksDB\bin\Debug\normnfkd.nlp
+C:\Users\JoeG\OneDrive - Rectify Group\Documents\Personal\Angie\Solemate\SolemateKicksDB\SolemateKicksDB\obj\Debug\SolemateKicksDB.csprojResolveAssemblyReference.cache
+C:\Users\JoeG\OneDrive - Rectify Group\Documents\Personal\Angie\Solemate\SolemateKicksDB\SolemateKicksDB\obj\Debug\SolemateKicksDB.Properties.Resources.resources
+C:\Users\JoeG\OneDrive - Rectify Group\Documents\Personal\Angie\Solemate\SolemateKicksDB\SolemateKicksDB\obj\Debug\SolemateKicksDB.csproj.GenerateResource.Cache
+C:\Users\JoeG\OneDrive - Rectify Group\Documents\Personal\Angie\Solemate\SolemateKicksDB\SolemateKicksDB\obj\Debug\SolemateKicksDB.exe
+C:\Users\JoeG\OneDrive - Rectify Group\Documents\Personal\Angie\Solemate\SolemateKicksDB\SolemateKicksDB\obj\Debug\SolemateKicksDB.pdb

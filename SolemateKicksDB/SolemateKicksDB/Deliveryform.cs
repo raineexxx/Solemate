@@ -615,7 +615,7 @@ namespace SolemateKicks
             {
                 lines.Add(string.Empty);
                 lines.Add(r.RequisitionReady == 1
-                    ? "Requisition " + r.RequisitionRef + " now has enough stock - ready for issuance."
+                    ? "Requisition " + r.RequisitionRef + " now has enough stock. Reserve it, then release it to the branch."
                     : "Requisition " + r.RequisitionRef + " still has items without enough stock.");
             }
 

@@ -24,6 +24,34 @@ namespace SolemateKicks
         public DateTime? DateSent { get; set; }
     }
 
+    /// <summary>An approved requisition that still has pairs to fill.</summary>
+    public class IssueRequisitionRow
+    {
+        public int RequisitionId { get; set; }
+        public string RefNo { get; set; }
+        public string Branch { get; set; }
+        public DateTime DateCreated { get; set; }
+        public string RequestedBy { get; set; }
+        public int Requested { get; set; }
+        public int Reserved { get; set; }
+        public int Issued { get; set; }
+    }
+
+    /// <summary>Pairs newly reserved, and how many approved lines are still short.</summary>
+    public class ReserveResult
+    {
+        public int Reserved { get; set; }
+        public int ShortLines { get; set; }
+    }
+
+    /// <summary>Pairs released to the branch, and whether that closed the requisition.</summary>
+    public class ReleaseResult
+    {
+        public int Released { get; set; }
+        public bool Closed { get; set; }
+        public string RefNo { get; set; }
+    }
+
     /// <summary>A purchase requisition: the shortage of an approved requisition, waiting for the Head's budget approval.</summary>
     public class PurchaseRequisitionRow
     {
@@ -263,6 +291,24 @@ namespace SolemateKicks
             {
                 return db.ExecuteQuery<PurchaseRequisitionRow>("EXEC dbo.usp_PurGetPRs").ToList();
             }
+        }
+
+        public static List<IssueRequisitionRow> GetRequisitionsToFill()
+        {
+            using (SolemateDataContext db = new SolemateDataContext())
+                return db.ExecuteQuery<IssueRequisitionRow>("EXEC dbo.usp_IssGetRequisitions").ToList();
+        }
+
+        public static ReserveResult ReserveStock(int requisitionId, AppUser user)
+        {
+            using (SolemateDataContext db = new SolemateDataContext())
+                return db.ExecuteQuery<ReserveResult>("EXEC dbo.usp_IssReserve {0}, {1}", requisitionId, user.UserId).First();
+        }
+
+        public static ReleaseResult ReleaseToBranch(int requisitionId, AppUser user)
+        {
+            using (SolemateDataContext db = new SolemateDataContext())
+                return db.ExecuteQuery<ReleaseResult>("EXEC dbo.usp_RelRelease {0}, {1}", requisitionId, user.UserId).First();
         }
 
         public static List<PrItemRow> GetPrItems(int prId)

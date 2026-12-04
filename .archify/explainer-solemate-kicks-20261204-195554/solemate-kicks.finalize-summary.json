@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\.archify\\explainer-solemate-kicks-20261204-195554\\candidate.archify.md",
+    "sha256": "9049114977ea33213908a7298f2fd65bb71e6e0b20b7120953405afebab5565d",
+    "bytes": 11741
+  },
+  "artifact": {
+    "path": "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\.archify\\explainer-solemate-kicks-20261204-195554\\solemate-kicks.html",
+    "sha256": "3fc3dcb5864c2d4bf3929c796132d282532ca2cbde50003edfacb7ebece6be38",
+    "bytes": 1357833
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\.archify\\explainer-solemate-kicks-20261204-195554\\solemate-kicks.finalize.json",
+    "summaryReceipt": "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\.archify\\explainer-solemate-kicks-20261204-195554\\solemate-kicks.finalize-summary.json"
+  },
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.3.4",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4",
+    "severity": "normal",
+    "summary": "Defaults Explainer to lightweight offer mode with opt-in proactive and opt-out on-demand, and links contributor card replies to archify.si.",
+    "checkedAt": "2026-12-02T06:11:30.656Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.2.0 → 3.3.4. A previous check at 2026-12-02T06:11:30.656Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.4. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:5fe3dc8ea44ba520fb85bdd7ab7f0ceff6ee8c8957eef91d6540dc947d8c5f99"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 2107,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}

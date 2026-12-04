@@ -45,7 +45,7 @@ namespace SolemateKicks
         private Label lblCount;
         private Label lblBanner;
         private Label lblDetail;
-        private Button btnNew, btnRevise, btnApprove, btnReject, btnCancel, btnInventory, btnDelivery, btnPurchasing, btnSales, btnIssuance, btnRefresh, btnDetails, btnNotifications;
+        private Button btnNew, btnRevise, btnApprove, btnReject, btnCancel, btnInventory, btnDelivery, btnPurchasing, btnSales, btnRefresh, btnDetails, btnNotifications;
         private System.Windows.Forms.Timer _notifTimer;
         public MainForm()
         {
@@ -232,13 +232,11 @@ namespace SolemateKicks
 
             btnInventory = MakeNavButton("INVENTORY", 112, OnInventory);   // everyone can view, only the Manager can edit
             btnSales = MakeNavButton("SALES", 84, OnSales);                // stock is deducted when a sale is completed
-            btnIssuance = MakeNavButton("ISSUANCE", 100, OnIssuance);      // reserve, issue and acknowledge stock
             btnPurchasing = MakeNavButton("PURCHASING", 124, OnPurchasing);
             btnDelivery = MakeNavButton("DELIVERY", 100, OnDelivery);
 
             flow.Controls.Add(btnInventory);
             flow.Controls.Add(btnSales);
-            flow.Controls.Add(btnIssuance);
             flow.Controls.Add(btnPurchasing);
             flow.Controls.Add(btnDelivery);
 
@@ -775,7 +773,7 @@ namespace SolemateKicks
         }
 
         // ==================================================================
-        //  ONE WINDOW: Inventory, Sales, Issuance, Purchasing, Delivery and Notifications open as a PAGE inside this window
+        //  ONE WINDOW: Inventory, Sales, Purchasing, Delivery and Notifications open as a PAGE inside this window
         //  (instead of a second window). The page's BACK / CLOSE button returns to the requisition list.
         // ==================================================================
         private Panel _pageHost;
@@ -851,11 +849,6 @@ namespace SolemateKicks
         private void OnSales(object sender, EventArgs e)
         {
             OpenPage(new SalesForm(), "Sales");
-        }
-
-        private void OnIssuance(object sender, EventArgs e)
-        {
-            OpenPage(new IssuanceForm(), "Issuance");
         }
 
         private void OnPurchasing(object sender, EventArgs e)

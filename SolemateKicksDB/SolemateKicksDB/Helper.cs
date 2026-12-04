@@ -95,8 +95,8 @@ namespace SolemateKicks
     }
 
     /// <summary>
-    /// Startup check. The database and procedures are created by Database.sql and StoredProcedures.sql,
-    /// so here we only make sure they are really there.
+    /// Startup check. The database is built by 01_Requisition.sql through 04_Delivery.sql.
+    /// This only checks that they have been run.
     /// </summary>
     public static class DbInitializer
     {
@@ -107,7 +107,7 @@ namespace SolemateKicks
                 if (!db.DatabaseExists())
                     throw new InvalidOperationException(
                         "The database SolemateKicksDB was not found.\r\n" +
-                        "Run Database.sql and then StoredProcedures.sql in SQL Server Object Explorer.");
+                        "Run 01_Requisition.sql, 02_Inventory.sql, 03_Purchasing.sql, then 04_Delivery.sql.");
 
                 int procCount = db.ExecuteQuery<int>(
                     "SELECT COUNT(*) FROM sys.procedures WHERE name LIKE 'usp[_]%'").First();
@@ -115,7 +115,7 @@ namespace SolemateKicks
                 if (procCount < 14)
                     throw new InvalidOperationException(
                         "The stored procedures are missing (found " + procCount + " of 14).\r\n" +
-                        "Run StoredProcedures.sql in SQL Server Object Explorer, then start the app again.");
+                        "Run 01_Requisition.sql through 04_Delivery.sql, then start the app again.");
             }
         }
     }

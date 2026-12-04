@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\Solemate\\.archify\\explainer-wave-plan-20261204-201441\\candidate.archify.md",
+    "sha256": "7485e0829d9236d381aa67d455f91178d37d091a4493282b611e41e6c1a480e9",
+    "bytes": 10497
+  },
+  "artifact": {
+    "path": "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\Solemate\\.archify\\explainer-wave-plan-20261204-201441\\wave-plan.html",
+    "sha256": "ba43e073bf69d9063b389f4666a8bded1d9e3f64e627f876ef0207e02cea766c",
+    "bytes": 1205204
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\Solemate\\.archify\\explainer-wave-plan-20261204-201441\\wave-plan.finalize.json",
+    "summaryReceipt": "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\Solemate\\.archify\\explainer-wave-plan-20261204-201441\\wave-plan.finalize-summary.json"
+  },
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.3.4",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4",
+    "severity": "normal",
+    "summary": "Defaults Explainer to lightweight offer mode with opt-in proactive and opt-out on-demand, and links contributor card replies to archify.si.",
+    "checkedAt": "2026-12-02T06:11:30.656Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.2.0 → 3.3.4. A previous check at 2026-12-02T06:11:30.656Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.4. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:5fe3dc8ea44ba520fb85bdd7ab7f0ceff6ee8c8957eef91d6540dc947d8c5f99"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 2393,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}

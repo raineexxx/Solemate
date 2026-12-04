@@ -1,0 +1,787 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "startedAt": "2026-12-04T11:58:04.059Z",
+  "specification": {
+    "path": "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\.archify\\explainer-solemate-kicks-20261204-195554\\candidate.archify.md",
+    "sha256": "9049114977ea33213908a7298f2fd65bb71e6e0b20b7120953405afebab5565d",
+    "bytes": 11741
+  },
+  "artifact": {
+    "path": "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\.archify\\explainer-solemate-kicks-20261204-195554\\solemate-kicks.html",
+    "sha256": "3fc3dcb5864c2d4bf3929c796132d282532ca2cbde50003edfacb7ebece6be38",
+    "bytes": 1357833
+  },
+  "stages": {
+    "browser-check": {
+      "status": "not-run",
+      "execution": "not-requested"
+    },
+    "validate": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": null,
+      "execution": "embedded-in-deliver",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\JoeG\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "explainer",
+        "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\.archify\\explainer-solemate-kicks-20261204-195554\\candidate.archify.md",
+        "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\.archify\\explainer-solemate-kicks-20261204-195554\\solemate-kicks.html",
+        "--quality",
+        "showcase",
+        "--repo-root",
+        "c:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\Solemate",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": true,
+        "command": "validate",
+        "specification": {
+          "sha256": "9049114977ea33213908a7298f2fd65bb71e6e0b20b7120953405afebab5565d",
+          "bytes": 11741
+        },
+        "validation": {
+          "checksPassed": 4,
+          "checkCount": 4,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        }
+      }
+    },
+    "deliver": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 1078,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\JoeG\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "explainer",
+        "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\.archify\\explainer-solemate-kicks-20261204-195554\\candidate.archify.md",
+        "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\.archify\\explainer-solemate-kicks-20261204-195554\\solemate-kicks.html",
+        "--quality",
+        "showcase",
+        "--repo-root",
+        "c:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\Solemate",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "receiptId": "19b227ca-33a1-40a5-9119-bd3117fa938e",
+        "ok": true,
+        "command": "deliver",
+        "type": "explainer",
+        "input": "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\.archify\\explainer-solemate-kicks-20261204-195554\\candidate.archify.md",
+        "output": "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\.archify\\explainer-solemate-kicks-20261204-195554\\solemate-kicks.html",
+        "explainer": {
+          "preparedSha256": "e96adfc675f4c3645d21ee61614043cb814fd216fdef9e2ed1b4804bb10f2847",
+          "dependencies": [
+            {
+              "kind": "repository",
+              "id": "roles",
+              "path": "SolemateKicksDB/SolemateKicksDB/Helper.cs",
+              "revision": "d16769565dbb4199e593e1dbd0f8a5425d152abd",
+              "sha256": "366ceeb0f976f6ccb5bfd22a9551e76c493f74956ecc1d0dac6b0c817dcd8716",
+              "bytes": 5125
+            },
+            {
+              "kind": "repository",
+              "id": "startup",
+              "path": "SolemateKicksDB/SolemateKicksDB/Program.cs",
+              "revision": "d16769565dbb4199e593e1dbd0f8a5425d152abd",
+              "sha256": "cc0a6594f6fda795c16f8a8a6fb1d4df126ee306db52bc7e361de0e850851669",
+              "bytes": 1516
+            },
+            {
+              "kind": "repository",
+              "id": "seed",
+              "path": "SolemateKicksDB/SolemateKicksDB/Database/1_Database.sql",
+              "revision": "d16769565dbb4199e593e1dbd0f8a5425d152abd",
+              "sha256": "e10c26c48490b5bf377cbbb06241326210871ff3baf1da70c2f5ce0565a0534d",
+              "bytes": 9662
+            },
+            {
+              "kind": "repository",
+              "id": "items",
+              "path": "SolemateKicksDB/SolemateKicksDB/Database/14_ItemApproval.sql",
+              "revision": "d16769565dbb4199e593e1dbd0f8a5425d152abd",
+              "sha256": "bec796d81022f4dd4be72d5ab2b219de7e9adb11835bc88659b5f1e63f35850f",
+              "bytes": 12446
+            },
+            {
+              "kind": "repository",
+              "id": "reserve",
+              "path": "SolemateKicksDB/SolemateKicksDB/Database/17_PurchaseRequisitions.sql",
+              "revision": "d16769565dbb4199e593e1dbd0f8a5425d152abd",
+              "sha256": "f640f1b42453dab98b8df0801474c28237320eb7822d6d30721792f8dccd4449",
+              "bytes": 29636
+            },
+            {
+              "kind": "repository",
+              "id": "send",
+              "path": "SolemateKicksDB/SolemateKicksDB/Database/17_PurchaseRequisitions.sql",
+              "revision": "d16769565dbb4199e593e1dbd0f8a5425d152abd",
+              "sha256": "f640f1b42453dab98b8df0801474c28237320eb7822d6d30721792f8dccd4449",
+              "bytes": 29636
+            },
+            {
+              "kind": "repository",
+              "id": "sale",
+              "path": "SolemateKicksDB/SolemateKicksDB/Database/9_Sales.sql",
+              "revision": "d16769565dbb4199e593e1dbd0f8a5425d152abd",
+              "sha256": "2e503d2d853923255f52d00c4bae49bedfced61a3daaa45fb14b6e245daf848d",
+              "bytes": 7462
+            },
+            {
+              "kind": "repository",
+              "id": "branch",
+              "path": "SolemateKicksDB/SolemateKicksDB/IssuanceService.cs",
+              "revision": "d16769565dbb4199e593e1dbd0f8a5425d152abd",
+              "sha256": "578fed95c9f818c0bd6ab3b86107bdac0810c2d54fecd3f609a408ef7369bfc1",
+              "bytes": 5079
+            },
+            {
+              "kind": "repository",
+              "id": "prices",
+              "path": "SolemateKicksDB/SolemateKicksDB/Database/17_PurchaseRequisitions.sql",
+              "revision": "d16769565dbb4199e593e1dbd0f8a5425d152abd",
+              "sha256": "f640f1b42453dab98b8df0801474c28237320eb7822d6d30721792f8dccd4449",
+              "bytes": 29636
+            },
+            {
+              "kind": "repository",
+              "id": "quotes",
+              "path": "SolemateKicksDB/SolemateKicksDB/QuotationsPanel.cs",
+              "revision": "d16769565dbb4199e593e1dbd0f8a5425d152abd",
+              "sha256": "8732ef9f2bb30022be1f46b4e094de9611211b92281ff49a88cc8906d1416cf8",
+              "bytes": 20530
+            },
+            {
+              "kind": "repository",
+              "id": "init",
+              "path": "SolemateKicksDB/SolemateKicksDB/Helper.cs",
+              "revision": "d16769565dbb4199e593e1dbd0f8a5425d152abd",
+              "sha256": "366ceeb0f976f6ccb5bfd22a9551e76c493f74956ecc1d0dac6b0c817dcd8716",
+              "bytes": 5125
+            },
+            {
+              "kind": "repository",
+              "id": "login",
+              "path": "SolemateKicksDB/SolemateKicksDB/RequisitionService.cs",
+              "revision": "d16769565dbb4199e593e1dbd0f8a5425d152abd",
+              "sha256": "9b97560374ae98efaf72f5d8ed12515a2177f309b179c42e70bc7a4f205e385c",
+              "bytes": 11282
+            },
+            {
+              "kind": "repository",
+              "id": "ack",
+              "path": "SolemateKicksDB/SolemateKicksDB/Database/16_IssuanceItemApproval.sql",
+              "revision": "d16769565dbb4199e593e1dbd0f8a5425d152abd",
+              "sha256": "b52ed051c8e8f1be99cc1d61d78f32efcb70ad546452e0bf9b99e2eca3798e28",
+              "bytes": 9810
+            },
+            {
+              "kind": "diagram-spec",
+              "id": "shoe-cycle",
+              "inline": true,
+              "sha256": "5093bc9bd11dece427946e3864bc8040fb34362ef225ea027c22a39c0e5a8aa7",
+              "bytes": 2740
+            },
+            {
+              "kind": "diagram-spec",
+              "id": "app-map",
+              "inline": true,
+              "sha256": "455ec83ce855ab6826bce1a2f45b5854161becf01e14558a30f8c923b2eb66e8",
+              "bytes": 1477
+            }
+          ]
+        },
+        "specification": {
+          "sha256": "9049114977ea33213908a7298f2fd65bb71e6e0b20b7120953405afebab5565d",
+          "bytes": 11741
+        },
+        "artifact": {
+          "sha256": "3fc3dcb5864c2d4bf3929c796132d282532ca2cbde50003edfacb7ebece6be38",
+          "bytes": 1357833
+        },
+        "validation": {
+          "checksPassed": 4,
+          "checkCount": 4,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        },
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      }
+    },
+    "check": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 486,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\JoeG\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "check",
+        "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\.archify\\explainer-solemate-kicks-20261204-195554\\solemate-kicks.html",
+        "--require-provenance"
+      ],
+      "receipt": {
+        "ok": true,
+        "file": "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\.archify\\explainer-solemate-kicks-20261204-195554\\solemate-kicks.html",
+        "family": "explainer",
+        "artifact": {
+          "sha256": "3fc3dcb5864c2d4bf3929c796132d282532ca2cbde50003edfacb7ebece6be38",
+          "bytes": 1357833
+        },
+        "checks": [
+          {
+            "name": "explainer_structure",
+            "ok": true,
+            "details": [
+              "114 unique DOM IDs"
+            ]
+          },
+          {
+            "name": "explainer_payload_identity",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "explainer_dependencies",
+            "ok": true,
+            "details": [
+              "15 frozen dependencies"
+            ]
+          },
+          {
+            "name": "explainer_native_diagrams",
+            "ok": true,
+            "details": [
+              "shoe-cycle: pass",
+              "app-map: pass"
+            ]
+          }
+        ],
+        "composition": {
+          "schemaVersion": 1,
+          "profile": "showcase",
+          "status": "pass",
+          "summary": {
+            "errors": 0,
+            "warnings": 0
+          },
+          "issues": [],
+          "nativeDiagrams": [
+            {
+              "id": "shoe-cycle",
+              "receipt": {
+                "ok": true,
+                "file": "C:\\Users\\JoeG\\AppData\\Local\\Temp\\archify-explainer-check-zEIlaE\\child.html",
+                "artifact": {
+                  "sha256": "a81b70891057f8ba276240e8f4629197d1f119f22bfdec8cc6d3a6816b8dbaeb",
+                  "bytes": 848697
+                },
+                "checks": [
+                  {
+                    "name": "single_svg",
+                    "ok": true,
+                    "details": [
+                      "found 1 <svg> block(s)"
+                    ]
+                  },
+                  {
+                    "name": "finite_svg",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "orthogonal_arrows",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "label_route_clearance",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_crossings",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_corridors",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "container_border_runs",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "route_rhythm",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "legend_clearance",
+                    "ok": true,
+                    "details": []
+                  }
+                ],
+                "composition": {
+                  "schemaVersion": 1,
+                  "profile": "showcase",
+                  "status": "pass",
+                  "summary": {
+                    "errors": 0,
+                    "warnings": 0
+                  },
+                  "metrics": {
+                    "properCrossings": 0,
+                    "resolvedCrossovers": 0,
+                    "ambiguousCorridors": 0,
+                    "arrowheadCollisions": 0,
+                    "containerBorderRuns": 0,
+                    "labelRouteClearanceIssues": 0,
+                    "labelCanvasOverflowIssues": 0,
+                    "minLabelRouteClearance": 11,
+                    "desktopReadabilityIssues": 0,
+                    "viewportHeightIssues": 0,
+                    "minProjectedNodeTextPx": 7.025495750708215,
+                    "maxBends": 0,
+                    "routesOverSuggestedBends": 0,
+                    "maxStretch": 1,
+                    "routesOverSuggestedStretch": 0,
+                    "minSegmentPx": 8,
+                    "minInteriorSegmentPx": null,
+                    "shortSegmentCount": 13,
+                    "shortEndpointSegmentCount": 13,
+                    "shortInteriorSegmentCount": 0,
+                    "microSegmentCount": 0
+                  },
+                  "suggestedLimits": {
+                    "bendsPerRelationship": 2,
+                    "stretch": 1.35,
+                    "segmentPx": 16,
+                    "microSegmentPx": 8
+                  },
+                  "routeReview": {
+                    "crossings": [],
+                    "detours": []
+                  },
+                  "leadingSpace": {
+                    "measured": false,
+                    "reviewSuggested": false
+                  },
+                  "desktopReadability": {
+                    "budgetBasis": "legacy-930",
+                    "readerContract": "declared-wide-v1",
+                    "availableDiagramWidth": 930,
+                    "actualBudgetPx": 930,
+                    "limit": "legacy",
+                    "requestedTargetPx": null,
+                    "requestedTargetMet": null,
+                    "hardFloorPx": 6,
+                    "hardFloorMet": true,
+                    "minimumOwner": {
+                      "kind": "edge",
+                      "id": "accept-to-reserve-1",
+                      "from": "accept",
+                      "to": "reserve"
+                    },
+                    "minimumSourceTextPx": 8,
+                    "minimumProjectedTextPx": 7.025495750708215,
+                    "semanticTextCount": 24
+                  },
+                  "issues": []
+                }
+              }
+            },
+            {
+              "id": "app-map",
+              "receipt": {
+                "ok": true,
+                "file": "C:\\Users\\JoeG\\AppData\\Local\\Temp\\archify-explainer-check-NAN5A8\\child.html",
+                "artifact": {
+                  "sha256": "1dd3fa5e1e4646c3ed921e931d2f3ece66f57a71099e44a6c6a6f0b44ea2ea55",
+                  "bytes": 842027
+                },
+                "checks": [
+                  {
+                    "name": "single_svg",
+                    "ok": true,
+                    "details": [
+                      "found 1 <svg> block(s)"
+                    ]
+                  },
+                  {
+                    "name": "finite_svg",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "orthogonal_arrows",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "label_route_clearance",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_crossings",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_corridors",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "container_border_runs",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "route_rhythm",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "legend_clearance",
+                    "ok": true,
+                    "details": []
+                  }
+                ],
+                "composition": {
+                  "schemaVersion": 1,
+                  "profile": "showcase",
+                  "status": "pass",
+                  "summary": {
+                    "errors": 0,
+                    "warnings": 0
+                  },
+                  "metrics": {
+                    "properCrossings": 0,
+                    "resolvedCrossovers": 6,
+                    "ambiguousCorridors": 0,
+                    "arrowheadCollisions": 0,
+                    "containerBorderRuns": 0,
+                    "labelRouteClearanceIssues": 0,
+                    "labelCanvasOverflowIssues": 0,
+                    "minLabelRouteClearance": 6.5,
+                    "desktopReadabilityIssues": 0,
+                    "viewportHeightIssues": 0,
+                    "minProjectedNodeTextPx": 8,
+                    "maxBends": 4,
+                    "routesOverSuggestedBends": 4,
+                    "maxStretch": 1.501,
+                    "routesOverSuggestedStretch": 1,
+                    "minSegmentPx": 24,
+                    "minInteriorSegmentPx": 44.5,
+                    "shortSegmentCount": 0,
+                    "shortEndpointSegmentCount": 0,
+                    "shortInteriorSegmentCount": 0,
+                    "microSegmentCount": 0
+                  },
+                  "suggestedLimits": {
+                    "bendsPerRelationship": 2,
+                    "stretch": 1.35,
+                    "segmentPx": 16,
+                    "microSegmentPx": 8
+                  },
+                  "routeReview": {
+                    "crossings": [
+                      {
+                        "left": {
+                          "id": "login-to-rules-1",
+                          "from": "login",
+                          "to": "rules",
+                          "label": "password",
+                          "collectionIndex": 0,
+                          "artifactIndex": 1
+                        },
+                        "right": {
+                          "id": "rules-to-home-1",
+                          "from": "rules",
+                          "to": "home",
+                          "label": "session",
+                          "collectionIndex": 1,
+                          "artifactIndex": 2
+                        },
+                        "point": [
+                          21,
+                          296.38461538461536
+                        ],
+                        "sharedNode": "rules"
+                      },
+                      {
+                        "left": {
+                          "id": "login-to-rules-1",
+                          "from": "login",
+                          "to": "rules",
+                          "label": "password",
+                          "collectionIndex": 0,
+                          "artifactIndex": 1
+                        },
+                        "right": {
+                          "id": "bell-to-home-1",
+                          "from": "bell",
+                          "to": "home",
+                          "label": "30 seconds",
+                          "collectionIndex": 8,
+                          "artifactIndex": 9
+                        },
+                        "point": [
+                          21,
+                          375.5
+                        ]
+                      },
+                      {
+                        "left": {
+                          "id": "rules-to-home-1",
+                          "from": "rules",
+                          "to": "home",
+                          "label": "session",
+                          "collectionIndex": 1,
+                          "artifactIndex": 2
+                        },
+                        "right": {
+                          "id": "bell-to-home-1",
+                          "from": "bell",
+                          "to": "home",
+                          "label": "30 seconds",
+                          "collectionIndex": 8,
+                          "artifactIndex": 9
+                        },
+                        "point": [
+                          16,
+                          375.5
+                        ],
+                        "sharedNode": "home"
+                      },
+                      {
+                        "left": {
+                          "id": "home-to-stock-1",
+                          "from": "home",
+                          "to": "stock",
+                          "label": "open",
+                          "collectionIndex": 2,
+                          "artifactIndex": 3
+                        },
+                        "right": {
+                          "id": "home-to-rules-1",
+                          "from": "home",
+                          "to": "rules",
+                          "label": "requests",
+                          "collectionIndex": 3,
+                          "artifactIndex": 4
+                        },
+                        "point": [
+                          94,
+                          449
+                        ],
+                        "sharedNode": "home"
+                      },
+                      {
+                        "left": {
+                          "id": "home-to-rules-1",
+                          "from": "home",
+                          "to": "rules",
+                          "label": "requests",
+                          "collectionIndex": 3,
+                          "artifactIndex": 4
+                        },
+                        "right": {
+                          "id": "stock-to-rules-1",
+                          "from": "stock",
+                          "to": "rules",
+                          "label": "actions",
+                          "collectionIndex": 4,
+                          "artifactIndex": 5
+                        },
+                        "point": [
+                          97.5,
+                          614
+                        ],
+                        "sharedNode": "rules"
+                      },
+                      {
+                        "left": {
+                          "id": "rules-to-bell-1",
+                          "from": "rules",
+                          "to": "bell",
+                          "label": "on change",
+                          "collectionIndex": 7,
+                          "artifactIndex": 8
+                        },
+                        "right": {
+                          "id": "bell-to-home-1",
+                          "from": "bell",
+                          "to": "home",
+                          "label": "30 seconds",
+                          "collectionIndex": 8,
+                          "artifactIndex": 9
+                        },
+                        "point": [
+                          16,
+                          1073
+                        ],
+                        "sharedNode": "bell"
+                      }
+                    ],
+                    "detours": [
+                      {
+                        "relationship": {
+                          "id": "login-to-rules-1",
+                          "from": "login",
+                          "to": "rules",
+                          "label": "password",
+                          "collectionIndex": 0,
+                          "artifactIndex": 1
+                        },
+                        "bends": 4,
+                        "stretch": 1.243
+                      },
+                      {
+                        "relationship": {
+                          "id": "home-to-rules-1",
+                          "from": "home",
+                          "to": "rules",
+                          "label": "requests",
+                          "collectionIndex": 3,
+                          "artifactIndex": 4
+                        },
+                        "bends": 4,
+                        "stretch": 1.501
+                      },
+                      {
+                        "relationship": {
+                          "id": "rules-to-paper-1",
+                          "from": "rules",
+                          "to": "paper",
+                          "label": "print",
+                          "collectionIndex": 6,
+                          "artifactIndex": 7
+                        },
+                        "bends": 4,
+                        "stretch": 1.273,
+                        "directCorridorBlockers": [
+                          {
+                            "id": "db",
+                            "label": "SolemateKicksDB",
+                            "box": [
+                              40,
+                              824,
+                              120,
+                              60
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "relationship": {
+                          "id": "bell-to-home-1",
+                          "from": "bell",
+                          "to": "home",
+                          "label": "30 seconds",
+                          "collectionIndex": 8,
+                          "artifactIndex": 9
+                        },
+                        "bends": 4,
+                        "stretch": 1.17
+                      }
+                    ]
+                  },
+                  "leadingSpace": {
+                    "measured": true,
+                    "emptyTopPx": 80,
+                    "emptyTopRatio": 0.056,
+                    "occupiedTop": 80,
+                    "viewBoxTop": 0,
+                    "canvasHeight": 1434,
+                    "typicalNodeHeight": 60,
+                    "reviewSuggested": false
+                  },
+                  "desktopReadability": {
+                    "budgetBasis": "legacy-930",
+                    "readerContract": "declared-wide-v1",
+                    "availableDiagramWidth": 930,
+                    "actualBudgetPx": 930,
+                    "limit": "legacy",
+                    "requestedTargetPx": 7.5,
+                    "requestedTargetMet": true,
+                    "hardFloorPx": 6,
+                    "hardFloorMet": true,
+                    "minimumOwner": {
+                      "kind": "edge",
+                      "id": "login-to-rules-1",
+                      "from": "login",
+                      "to": "rules"
+                    },
+                    "minimumSourceTextPx": 8,
+                    "minimumProjectedTextPx": 8,
+                    "semanticTextCount": 16
+                  },
+                  "issues": []
+                }
+              }
+            }
+          ]
+        },
+        "diagnostics": [],
+        "provenance": "current",
+        "deliveryReceiptId": "19b227ca-33a1-40a5-9119-bd3117fa938e"
+      }
+    }
+  },
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  },
+  "diagnostics": [],
+  "evidence": {
+    "receipt": "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\.archify\\explainer-solemate-kicks-20261204-195554\\solemate-kicks.finalize.json",
+    "summaryReceipt": "C:\\Users\\JoeG\\OneDrive - Rectify Group\\Documents\\Personal\\Angie\\.archify\\explainer-solemate-kicks-20261204-195554\\solemate-kicks.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "finishedAt": "2026-12-04T11:58:06.166Z",
+  "durationMs": 2107,
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.3.4",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4",
+    "severity": "normal",
+    "summary": "Defaults Explainer to lightweight offer mode with opt-in proactive and opt-out on-demand, and links contributor card replies to archify.si.",
+    "checkedAt": "2026-12-02T06:11:30.656Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.2.0 → 3.3.4. A previous check at 2026-12-02T06:11:30.656Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.4. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:5fe3dc8ea44ba520fb85bdd7ab7f0ceff6ee8c8957eef91d6540dc947d8c5f99"
+  }
+}
