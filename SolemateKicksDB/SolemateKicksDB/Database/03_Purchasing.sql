@@ -241,7 +241,7 @@ BEGIN
     ORDER BY r.DateCreated, r.RequisitionId;
 END
 GO
-/* ---------- reserve (same as 16_IssuanceItemApproval.sql) + purchase requisition for the shortage ---------- */
+/* ---------- reserve free pairs, then a purchase requisition for the shortage ---------- */
 CREATE OR ALTER PROCEDURE dbo.usp_IssReserve
     @RequisitionId INT, @UserId INT
 AS

@@ -11,7 +11,7 @@ namespace SolemateKicks
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
 
-            // Creates the SolemateKicksDB database + sample data the first time the app runs.
+            // The database is built by Database\01_Requisition.sql through 04_Delivery.sql. This only checks that it is there.
             try
             {
                 DbInitializer.EnsureCreated();

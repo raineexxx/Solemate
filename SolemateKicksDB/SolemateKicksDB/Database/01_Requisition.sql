@@ -710,9 +710,8 @@ BEGIN
 
     COMMIT;
 
-    -- paper 3.2: once approved, the system reserves the available stock of the APPROVED items and the
-    -- shortage becomes a purchase requisition. (Skipped silently if 15_ / 17_ have not been run yet;
-    -- the Manager's RESERVE button does the same later.)
+    -- Once approved, reserve the free stock of the approved lines and open a purchase requisition
+    -- for the shortage. The Manager can reserve again later for stock that arrives after this.
     IF @NewStatus = N'Approved'
        AND OBJECT_ID(N'dbo.usp_IssReserveCore') IS NOT NULL
        AND OBJECT_ID(N'dbo.usp_PurEnsurePR') IS NOT NULL

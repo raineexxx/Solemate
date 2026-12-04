@@ -723,8 +723,8 @@ BEGIN
 END
 GO
 /* Hand reserved pairs to the branch. Stock drops, and the movement is named with the requisition.
-   A line with nothing reserved (already issued, or already released) is refused.
-   The requisition closes when every approved line has been handed over and no slip is still unsigned. */
+   Pairs that are already released are refused.
+   The requisition closes when every approved line has been handed over. */
 CREATE OR ALTER PROCEDURE dbo.usp_RelRelease
     @RequisitionId INT, @UserId INT
 AS

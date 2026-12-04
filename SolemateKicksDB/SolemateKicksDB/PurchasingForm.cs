@@ -372,7 +372,7 @@ namespace SolemateKicks
             LoadData();
         }
 
-        // Same procedure the Issuance screen uses. A second copy of the reserve math would count the same pairs twice.
+        // Reserve uses usp_IssReserve. A second copy of that math would count the same pairs twice.
         private void OnReserveStock(object sender, EventArgs e)
         {
             using (ReserveStockDialog dlg = new ReserveStockDialog(_user))
